@@ -20,78 +20,78 @@
   "inviteUrl": "https://fantasy.premierleague.com/leagues/auto-join/hjvfhs",
   "standingsUrl": "https://fantasy.premierleague.com/en/leagues/588890/standings/c",
   "totalManagers": 50,
-  "gameweek": 11,
-  "updated": "2026-11-24",
+  "gameweek": 12,
+  "updated": "2026-12-02",
   "standings": [
     {
       "pos": 1,
       "manager": "Michael Jacob",
       "team": "Hazard Warning",
-      "gw": 39,
-      "total": 727
+      "gw": 0,
+      "total": 786
     },
     {
       "pos": 2,
       "manager": "Taylor Beck",
       "team": "Caicedo and Confused",
-      "gw": 26,
-      "total": 719
+      "gw": 0,
+      "total": 772
     },
     {
       "pos": 3,
       "manager": "Jerry Oleszczyk",
       "team": "Diamond's Dogs",
-      "gw": 36,
-      "total": 717
+      "gw": 0,
+      "total": 771
     },
     {
       "pos": 4,
-      "manager": "Zach D",
-      "team": "Busquets n gravy",
-      "gw": 37,
-      "total": 700
+      "manager": "Christopher Thorpe",
+      "team": "Boehly’s Xabi Ending",
+      "gw": 8,
+      "total": 764
     },
     {
-      "pos": 4,
-      "manager": "Gerald McKim",
-      "team": "raldinho",
-      "gw": 24,
-      "total": 700
+      "pos": 5,
+      "manager": "Nathan Davis",
+      "team": "Back the Blues Team",
+      "gw": 10,
+      "total": 761
     },
     {
       "pos": 6,
-      "manager": "Obaololade Dharay",
-      "team": "dharayking",
-      "gw": 33,
-      "total": 697
+      "manager": "Javier Urquizo",
+      "team": "Nova FC",
+      "gw": 0,
+      "total": 756
     },
     {
       "pos": 7,
-      "manager": "G X",
-      "team": "CRASH ★",
-      "gw": 24,
-      "total": 694
+      "manager": "Zach D",
+      "team": "Busquets n gravy",
+      "gw": 0,
+      "total": 753
     },
     {
       "pos": 8,
-      "manager": "Javier Urquizo",
-      "team": "Nova FC",
-      "gw": 41,
-      "total": 694
+      "manager": "Obaololade Dharay",
+      "team": "dharayking",
+      "gw": 0,
+      "total": 748
     },
     {
       "pos": 9,
-      "manager": "Nathan Davis",
-      "team": "Back the Blues Team",
-      "gw": 33,
-      "total": 692
+      "manager": "Gerald McKim",
+      "team": "raldinho",
+      "gw": 0,
+      "total": 747
     },
     {
       "pos": 10,
-      "manager": "Christopher Thorpe",
-      "team": "Boehly’s Xabi Ending",
-      "gw": 37,
-      "total": 691
+      "manager": "John Clark-Sandino",
+      "team": "pollas poderosas FC",
+      "gw": 0,
+      "total": 747
     }
   ]
 }
