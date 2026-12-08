@@ -20,78 +20,78 @@
   "inviteUrl": "https://fantasy.premierleague.com/leagues/auto-join/hjvfhs",
   "standingsUrl": "https://fantasy.premierleague.com/en/leagues/588890/standings/c",
   "totalManagers": 50,
-  "gameweek": 12,
-  "updated": "2026-12-02",
+  "gameweek": 14,
+  "updated": "2026-12-08",
   "standings": [
     {
       "pos": 1,
-      "manager": "Michael Jacob",
-      "team": "Hazard Warning",
-      "gw": 0,
-      "total": 786
+      "manager": "Taylor Beck",
+      "team": "Caicedo and Confused",
+      "gw": 58,
+      "total": 881
     },
     {
       "pos": 2,
-      "manager": "Taylor Beck",
-      "team": "Caicedo and Confused",
-      "gw": 0,
-      "total": 772
+      "manager": "Michael Jacob",
+      "team": "Hazard Warning",
+      "gw": 42,
+      "total": 874
     },
     {
       "pos": 3,
       "manager": "Jerry Oleszczyk",
       "team": "Diamond's Dogs",
-      "gw": 0,
-      "total": 771
+      "gw": 53,
+      "total": 871
     },
     {
       "pos": 4,
       "manager": "Christopher Thorpe",
       "team": "Boehly’s Xabi Ending",
-      "gw": 8,
-      "total": 764
+      "gw": 53,
+      "total": 869
     },
     {
       "pos": 5,
-      "manager": "Nathan Davis",
-      "team": "Back the Blues Team",
-      "gw": 10,
-      "total": 761
+      "manager": "John Clark-Sandino",
+      "team": "pollas poderosas FC",
+      "gw": 49,
+      "total": 855
     },
     {
       "pos": 6,
-      "manager": "Javier Urquizo",
-      "team": "Nova FC",
-      "gw": 0,
-      "total": 756
+      "manager": "Jeremy Rose",
+      "team": "Big Ballers",
+      "gw": 66,
+      "total": 848
     },
     {
       "pos": 7,
-      "manager": "Zach D",
-      "team": "Busquets n gravy",
-      "gw": 0,
-      "total": 753
+      "manager": "Javier Urquizo",
+      "team": "Nova FC",
+      "gw": 44,
+      "total": 844
     },
     {
       "pos": 8,
-      "manager": "Obaololade Dharay",
-      "team": "dharayking",
-      "gw": 0,
-      "total": 748
+      "manager": "Nathan Davis",
+      "team": "Back the Blues Team",
+      "gw": 44,
+      "total": 843
     },
     {
       "pos": 9,
-      "manager": "Gerald McKim",
-      "team": "raldinho",
-      "gw": 0,
-      "total": 747
+      "manager": "Angel García",
+      "team": "Clearlake Capital FC",
+      "gw": 49,
+      "total": 841
     },
     {
       "pos": 10,
-      "manager": "John Clark-Sandino",
-      "team": "pollas poderosas FC",
-      "gw": 0,
-      "total": 747
+      "manager": "Gerald McKim",
+      "team": "raldinho",
+      "gw": 53,
+      "total": 840
     }
   ]
 }
