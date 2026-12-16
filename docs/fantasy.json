@@ -20,78 +20,78 @@
   "inviteUrl": "https://fantasy.premierleague.com/leagues/auto-join/hjvfhs",
   "standingsUrl": "https://fantasy.premierleague.com/en/leagues/588890/standings/c",
   "totalManagers": 50,
-  "gameweek": 14,
-  "updated": "2026-12-08",
+  "gameweek": 15,
+  "updated": "2026-12-16",
   "standings": [
     {
       "pos": 1,
       "manager": "Taylor Beck",
       "team": "Caicedo and Confused",
-      "gw": 58,
-      "total": 881
+      "gw": 57,
+      "total": 938
     },
     {
       "pos": 2,
-      "manager": "Michael Jacob",
-      "team": "Hazard Warning",
-      "gw": 42,
-      "total": 874
+      "manager": "Jerry Oleszczyk",
+      "team": "Diamond's Dogs",
+      "gw": 66,
+      "total": 937
     },
     {
       "pos": 3,
-      "manager": "Jerry Oleszczyk",
-      "team": "Diamond's Dogs",
-      "gw": 53,
-      "total": 871
+      "manager": "Javier Urquizo",
+      "team": "Nova FC",
+      "gw": 89,
+      "total": 933
     },
     {
       "pos": 4,
-      "manager": "Christopher Thorpe",
-      "team": "Boehly’s Xabi Ending",
-      "gw": 53,
-      "total": 869
+      "manager": "Michael Jacob",
+      "team": "Hazard Warning",
+      "gw": 56,
+      "total": 930
     },
     {
       "pos": 5,
       "manager": "John Clark-Sandino",
       "team": "pollas poderosas FC",
-      "gw": 49,
-      "total": 855
+      "gw": 72,
+      "total": 927
     },
     {
       "pos": 6,
-      "manager": "Jeremy Rose",
-      "team": "Big Ballers",
-      "gw": 66,
-      "total": 848
+      "manager": "Christopher Thorpe",
+      "team": "Boehly’s Xabi Ending",
+      "gw": 54,
+      "total": 923
     },
     {
       "pos": 7,
-      "manager": "Javier Urquizo",
-      "team": "Nova FC",
-      "gw": 44,
-      "total": 844
+      "manager": "Nathan Davis",
+      "team": "Back the Blues Team",
+      "gw": 74,
+      "total": 917
     },
     {
       "pos": 8,
-      "manager": "Nathan Davis",
-      "team": "Back the Blues Team",
-      "gw": 44,
-      "total": 843
+      "manager": "Angel García",
+      "team": "Clearlake Capital FC",
+      "gw": 74,
+      "total": 915
     },
     {
       "pos": 9,
-      "manager": "Angel García",
-      "team": "Clearlake Capital FC",
-      "gw": 49,
-      "total": 841
+      "manager": "Gerald McKim",
+      "team": "raldinho",
+      "gw": 67,
+      "total": 907
     },
     {
       "pos": 10,
-      "manager": "Gerald McKim",
-      "team": "raldinho",
-      "gw": 53,
-      "total": 840
+      "manager": "Obaololade Dharay",
+      "team": "dharayking",
+      "gw": 72,
+      "total": 907
     }
   ]
 }
