@@ -20,78 +20,78 @@
   "inviteUrl": "https://fantasy.premierleague.com/leagues/auto-join/hjvfhs",
   "standingsUrl": "https://fantasy.premierleague.com/en/leagues/588890/standings/c",
   "totalManagers": 50,
-  "gameweek": 15,
-  "updated": "2026-12-16",
+  "gameweek": 16,
+  "updated": "2026-12-22",
   "standings": [
     {
       "pos": 1,
-      "manager": "Taylor Beck",
-      "team": "Caicedo and Confused",
-      "gw": 57,
-      "total": 938
+      "manager": "Jerry Oleszczyk",
+      "team": "Diamond's Dogs",
+      "gw": 118,
+      "total": 1055
     },
     {
       "pos": 2,
-      "manager": "Jerry Oleszczyk",
-      "team": "Diamond's Dogs",
-      "gw": 66,
-      "total": 937
+      "manager": "John Clark-Sandino",
+      "team": "pollas poderosas FC",
+      "gw": 90,
+      "total": 1017
     },
     {
       "pos": 3,
       "manager": "Javier Urquizo",
       "team": "Nova FC",
-      "gw": 89,
-      "total": 933
+      "gw": 83,
+      "total": 1016
     },
     {
       "pos": 4,
-      "manager": "Michael Jacob",
-      "team": "Hazard Warning",
-      "gw": 56,
-      "total": 930
+      "manager": "Taylor Beck",
+      "team": "Caicedo and Confused",
+      "gw": 74,
+      "total": 1012
     },
     {
       "pos": 5,
-      "manager": "John Clark-Sandino",
-      "team": "pollas poderosas FC",
-      "gw": 72,
-      "total": 927
+      "manager": "Michael Jacob",
+      "team": "Hazard Warning",
+      "gw": 82,
+      "total": 1012
     },
     {
       "pos": 6,
-      "manager": "Christopher Thorpe",
-      "team": "Boehly’s Xabi Ending",
-      "gw": 54,
-      "total": 923
+      "manager": "Angel García",
+      "team": "Clearlake Capital FC",
+      "gw": 93,
+      "total": 1008
     },
     {
       "pos": 7,
       "manager": "Nathan Davis",
       "team": "Back the Blues Team",
-      "gw": 74,
-      "total": 917
+      "gw": 84,
+      "total": 1001
     },
     {
       "pos": 8,
-      "manager": "Angel García",
-      "team": "Clearlake Capital FC",
-      "gw": 74,
-      "total": 915
+      "manager": "Owen Magee",
+      "team": "Magowen's Team",
+      "gw": 92,
+      "total": 994
     },
     {
       "pos": 9,
-      "manager": "Gerald McKim",
-      "team": "raldinho",
-      "gw": 67,
-      "total": 907
+      "manager": "Jeremy Rose",
+      "team": "Big Ballers",
+      "gw": 87,
+      "total": 992
     },
     {
       "pos": 10,
-      "manager": "Obaololade Dharay",
-      "team": "dharayking",
-      "gw": 72,
-      "total": 907
+      "manager": "Zach D",
+      "team": "Busquets n gravy",
+      "gw": 91,
+      "total": 992
     }
   ]
 }
