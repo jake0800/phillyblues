@@ -248,7 +248,7 @@
       "opponent": "Manchester United",
       "home": false,
       "venue": "Old Trafford",
-      "kickoffET": "10:00 AM",
+      "kickoffET": "12:30 PM",
       "competition": "Premier League · Matchweek 24",
       "label": null,
       "note": null
@@ -258,7 +258,7 @@
       "opponent": "Newcastle United",
       "home": false,
       "venue": "St James' Park",
-      "kickoffET": "3:00 PM",
+      "kickoffET": "2:30 PM",
       "competition": "Premier League · Matchweek 25",
       "label": null,
       "note": null
@@ -274,11 +274,11 @@
       "note": null
     },
     {
-      "date": "2027-02-27",
+      "date": "2027-02-28",
       "opponent": "Aston Villa",
       "home": false,
       "venue": "Villa Park",
-      "kickoffET": "10:00 AM",
+      "kickoffET": "9:00 AM",
       "competition": "Premier League · Matchweek 27",
       "label": null,
       "note": null
