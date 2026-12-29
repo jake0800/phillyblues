@@ -20,78 +20,78 @@
   "inviteUrl": "https://fantasy.premierleague.com/leagues/auto-join/hjvfhs",
   "standingsUrl": "https://fantasy.premierleague.com/en/leagues/588890/standings/c",
   "totalManagers": 50,
-  "gameweek": 16,
-  "updated": "2026-12-22",
+  "gameweek": 17,
+  "updated": "2026-12-29",
   "standings": [
     {
       "pos": 1,
       "manager": "Jerry Oleszczyk",
       "team": "Diamond's Dogs",
-      "gw": 118,
-      "total": 1055
+      "gw": 0,
+      "total": 1115
     },
     {
       "pos": 2,
-      "manager": "John Clark-Sandino",
-      "team": "pollas poderosas FC",
-      "gw": 90,
-      "total": 1017
+      "manager": "Javier Urquizo",
+      "team": "Nova FC",
+      "gw": 0,
+      "total": 1103
     },
     {
       "pos": 3,
-      "manager": "Javier Urquizo",
-      "team": "Nova FC",
-      "gw": 83,
-      "total": 1016
+      "manager": "Taylor Beck",
+      "team": "Caicedo and Confused",
+      "gw": 0,
+      "total": 1084
     },
     {
       "pos": 4,
-      "manager": "Taylor Beck",
-      "team": "Caicedo and Confused",
-      "gw": 74,
-      "total": 1012
+      "manager": "John Clark-Sandino",
+      "team": "pollas poderosas FC",
+      "gw": 0,
+      "total": 1083
     },
     {
       "pos": 5,
-      "manager": "Michael Jacob",
-      "team": "Hazard Warning",
-      "gw": 82,
-      "total": 1012
+      "manager": "Nathan Davis",
+      "team": "Back the Blues Team",
+      "gw": 0,
+      "total": 1082
     },
     {
       "pos": 6,
-      "manager": "Angel García",
-      "team": "Clearlake Capital FC",
-      "gw": 93,
-      "total": 1008
+      "manager": "Michael Jacob",
+      "team": "Hazard Warning",
+      "gw": 0,
+      "total": 1080
     },
     {
       "pos": 7,
-      "manager": "Nathan Davis",
-      "team": "Back the Blues Team",
-      "gw": 84,
-      "total": 1001
+      "manager": "Owen Magee",
+      "team": "Magowen's Team",
+      "gw": 0,
+      "total": 1067
     },
     {
       "pos": 8,
-      "manager": "Owen Magee",
-      "team": "Magowen's Team",
-      "gw": 92,
-      "total": 994
+      "manager": "Christopher Thorpe",
+      "team": "Boehly’s Xabi Ending",
+      "gw": 0,
+      "total": 1067
     },
     {
       "pos": 9,
-      "manager": "Jeremy Rose",
-      "team": "Big Ballers",
-      "gw": 87,
-      "total": 992
+      "manager": "Angel García",
+      "team": "Clearlake Capital FC",
+      "gw": 0,
+      "total": 1061
     },
     {
       "pos": 10,
-      "manager": "Zach D",
-      "team": "Busquets n gravy",
-      "gw": 91,
-      "total": 992
+      "manager": "Jeff Peterman",
+      "team": "The Buthchers Hook",
+      "gw": 0,
+      "total": 1057
     }
   ]
 }
